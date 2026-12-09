@@ -1,0 +1,1 @@
+{"description":"SpringHomestays Management — private owner CRM (Chennai). Static web app: residents, rooms, rent, EB, refunds, vacating, expenses, groceries and finance.","engines":{"node":">=18"},"name":"springhomestays-crm","private":true,"scripts":{"dev":"node server.js","start":"node server.js","test":"node tests/smoke-test.js"},"version":"1.0.0"}
